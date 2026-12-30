@@ -42,6 +42,7 @@
 
 ### Internal
 
+* 🔥 Drop support for Python 3.10. PR [#322](https://github.com/tiangolo/uvicorn-gunicorn-starlette-docker/pull/322) by [@tiangolo](https://github.com/tiangolo).
 * ⬆ Bump the github-actions group across 1 directory with 5 updates. PR [#315](https://github.com/tiangolo/uvicorn-gunicorn-starlette-docker/pull/315) by [@dependabot[bot]](https://github.com/apps/dependabot).
 * ⬆ Bump the github-actions group across 1 directory with 3 updates. PR [#306](https://github.com/tiangolo/uvicorn-gunicorn-starlette-docker/pull/306) by [@dependabot[bot]](https://github.com/apps/dependabot).
 * 👷 Migrate automatic labels to Latest Changes. PR [#296](https://github.com/tiangolo/uvicorn-gunicorn-starlette-docker/pull/296) by [@tiangolo](https://github.com/tiangolo).
