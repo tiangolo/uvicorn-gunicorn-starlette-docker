@@ -8,6 +8,7 @@
 
 ### Upgrades
 
+* ⬆ Bump uvicorn from 0.54.0 to 0.58.0. PR [#321](https://github.com/tiangolo/uvicorn-gunicorn-starlette-docker/pull/321) by [@dependabot[bot]](https://github.com/apps/dependabot).
 * ⬆ Bump gunicorn from 26.2.0 to 27.0.1. PR [#317](https://github.com/tiangolo/uvicorn-gunicorn-starlette-docker/pull/317) by [@dependabot[bot]](https://github.com/apps/dependabot).
 * ⬆ Bump starlette from 1.6.0 to 1.7.0. PR [#311](https://github.com/tiangolo/uvicorn-gunicorn-starlette-docker/pull/311) by [@dependabot[bot]](https://github.com/apps/dependabot).
 * ⬆ Bump uvicorn from 0.52.4 to 0.54.0. PR [#312](https://github.com/tiangolo/uvicorn-gunicorn-starlette-docker/pull/312) by [@dependabot[bot]](https://github.com/apps/dependabot).
@@ -42,6 +43,7 @@
 
 ### Internal
 
+* 🔥 Drop support for Python 3.10. PR [#322](https://github.com/tiangolo/uvicorn-gunicorn-starlette-docker/pull/322) by [@tiangolo](https://github.com/tiangolo).
 * ⬆ Bump the github-actions group across 1 directory with 5 updates. PR [#315](https://github.com/tiangolo/uvicorn-gunicorn-starlette-docker/pull/315) by [@dependabot[bot]](https://github.com/apps/dependabot).
 * ⬆ Bump the github-actions group across 1 directory with 3 updates. PR [#306](https://github.com/tiangolo/uvicorn-gunicorn-starlette-docker/pull/306) by [@dependabot[bot]](https://github.com/apps/dependabot).
 * 👷 Migrate automatic labels to Latest Changes. PR [#296](https://github.com/tiangolo/uvicorn-gunicorn-starlette-docker/pull/296) by [@tiangolo](https://github.com/tiangolo).
