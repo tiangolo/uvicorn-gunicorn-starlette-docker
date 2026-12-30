@@ -8,6 +8,7 @@
 
 ### Upgrades
 
+* ⬆ Bump gunicorn from 26.2.0 to 27.0.1. PR [#317](https://github.com/tiangolo/uvicorn-gunicorn-starlette-docker/pull/317) by [@dependabot[bot]](https://github.com/apps/dependabot).
 * ⬆ Bump starlette from 1.6.0 to 1.7.0. PR [#311](https://github.com/tiangolo/uvicorn-gunicorn-starlette-docker/pull/311) by [@dependabot[bot]](https://github.com/apps/dependabot).
 * ⬆ Bump uvicorn from 0.52.4 to 0.54.0. PR [#312](https://github.com/tiangolo/uvicorn-gunicorn-starlette-docker/pull/312) by [@dependabot[bot]](https://github.com/apps/dependabot).
 * ⬆ Bump starlette from 0.50.0 to 1.6.0. PR [#301](https://github.com/tiangolo/uvicorn-gunicorn-starlette-docker/pull/301) by [@dependabot[bot]](https://github.com/apps/dependabot).
