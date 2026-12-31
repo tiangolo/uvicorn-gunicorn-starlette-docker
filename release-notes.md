@@ -40,6 +40,7 @@
 
 ### Docs
 
+* 📝 Fix broken links and typos in the README. PR [#323](https://github.com/tiangolo/uvicorn-gunicorn-starlette-docker/pull/323) by [@tiangolo](https://github.com/tiangolo).
 * 📝 Deprecate this Docker image, use Uvicorn with `--workers` ✨. PR [#183](https://github.com/tiangolo/uvicorn-gunicorn-starlette-docker/pull/183) by [@tiangolo](https://github.com/tiangolo).
 
 ### Internal
